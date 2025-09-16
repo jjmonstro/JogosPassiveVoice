@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passive Voice Monster Slayer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="background-music" src="supernova.mp3" loop></audio>
+    <div id="game-container">
+        <h1>Passive Voice Monster Slayer</h1>
+        <div id="monster-area">
+            <img id="monster-image" src="" alt="Monstro">
+            <div id="monster-health-bar-container">
+                <div id="monster-health-bar"></div>
+            </div>
+            <p id="monster-name"></p>
+        </div>
+        <div id="sentence-area">
+            <p>Transforme esta frase para a voz passiva:</p>
+            <p id="active-sentence"></p>
+        </div>
+        <div id="input-area">
+            <input type="text" id="passive-input" placeholder="Digite a frase na voz passiva aqui">
+            <button id="attack-button">Atacar!</button>
+        </div>
+        <div id="feedback-area">
+            <p id="feedback-text"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
